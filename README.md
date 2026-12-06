@@ -1,6 +1,6 @@
 # Sharon LaFleur
 
-**Product designer · Design systems · Agentic AI** · Utah
+**Product Designer · Design Systems · Agentic AI** · Utah
 
 I've been designing products for almost 8 years, in enterprise SaaS and benefits technology at BambooHR, HealthEquity and Workfront (now Adobe Workfront). I gravitate toward extreme simplicity, with moments of delight. Today I design and build with AI agents, so my ideas get tested in working code, not only in Figma.
 
