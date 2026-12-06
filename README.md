@@ -2,28 +2,28 @@
 
 **Product Designer · Design Systems · Agentic AI** · Utah
 
-I've been designing products for almost 8 years, in enterprise SaaS and benefits technology at BambooHR, HealthEquity and Workfront (now Adobe Workfront). I gravitate toward extreme simplicity, with moments of delight. Today I design and build with AI agents, so my ideas get tested in working code, not only in Figma.
+I've designed enterprise products for 8+ years in SaaS and benefits technology at BambooHR, HealthEquity, and Workfront (now Adobe Workfront). My style generally gravitates toward extreme simplicity, with moments of delight. I design and build using AI agents, functional front-end code, and Figma.
 
 [Lantern in Storybook](https://lanterndesignsystem.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sharonlafleur/) · [sharonlafleur@gmail.com](mailto:sharonlafleur@gmail.com)
 
 ## Selected work
 
-| Project | What it shows | See it |
+| Project | Details | Links |
 | --- | --- | --- |
-| **Lantern Design System** | One design system with a theme for each of my products. Tokens, accessible React Aria components (WCAG 2.2) and a documented decision log. | [Storybook](https://lanterndesignsystem.netlify.app/) · [Wiki](https://github.com/sharonlafleur1984/lantern-design-system/wiki) |
-| **After Graduation** | A planner that helps high school students map out life after graduation, built with IEP and 504 accommodations in mind. | [Prototype](https://afterhighschool.netlify.app/) · [Wiki](https://github.com/sharonlafleur1984/after-graduation/wiki) |
-| **How I work** | My process, custom Claude skills and templates for designing and building with AI. | [Repo](https://github.com/sharonlafleur1984/how-i-work) |
+| **Lantern Design System** | A single design system foundation I built with the ability to customize themes for each of my products. Built on a foundation of accessible React Aria components (WCAG 2.2 compliant) with documentation | [Storybook](https://lanterndesignsystem.netlify.app/) · [Wiki](https://github.com/sharonlafleur1984/lantern-design-system/wiki) |
+| **After Graduation** | A project I worked on with my son to highlight project management skills | [Prototype](https://afterhighschool.netlify.app/) · [Wiki](https://github.com/sharonlafleur1984/after-graduation/wiki) |
+| **How I Work** | How I approach a new custom project. Including custom Claude skills I have developed over time, and project templates to show my process when designing and building using AI. | [Repo](https://github.com/sharonlafleur1984/how-i-work) |
 
 ## What I do
 
-- **Product design:** user research, usability testing, interaction design, prototyping
-- **Design systems:** tokens, multi-brand theming, React Aria, Storybook, accessibility (WCAG 2.2)
-- **Agentic AI:** designing products where AI agents do real work for people, and building with Claude Code and custom skills
+- **Product Design:** user research, usability testing, interaction design, prototyping
+- **Design Systems:** integrating tokens, multi-brand theming, React Aria, Storybook, and accessibility (WCAG 2.2)
+- **Agentic AI:** designing products where AI agents perform tasks for the end user, as well as experience building with Claude Code and creating custom skills
 
 ## How I use AI
 
-AI agents write most of my code. The product decisions, the design and what ships are mine.
+AI agents write most of my code. The wiki design, product decisions, and design decisions are organized with AI assistance, but are gatekept by me.
 
 ## Get in touch
 
-I'm open to product design roles. Find me on [LinkedIn](https://www.linkedin.com/in/sharonlafleur/) or email [sharonlafleur@gmail.com](mailto:sharonlafleur@gmail.com).
+I'm open and available for full-time senior product design roles. Currently working in a contract role. Find me on [LinkedIn](https://www.linkedin.com/in/sharonlafleur/) or email [sharonlafleur@gmail.com](mailto:sharonlafleur@gmail.com).
