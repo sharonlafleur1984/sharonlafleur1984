@@ -14,6 +14,15 @@ I've designed enterprise products for 8+ years in SaaS and benefits technology a
 | **After Graduation** | A project I worked on with my son to highlight project management skills | [Prototype](https://afterhighschool.netlify.app/) · [Wiki](https://github.com/sharonlafleur1984/after-graduation/wiki) |
 | **How I Work** | How I approach a new custom project. Including custom Claude skills I have developed over time, and project templates to show my process when designing and building using AI. | [Repo](https://github.com/sharonlafleur1984/how-i-work) |
 
+## Private repos
+
+| Project | What it shows |
+| --- | --- |
+| **Audio mastering app** (client project) | Front-end design for a mastering tool, including an AI assistant that works by voice, text, keyboard and screen reader. |
+| **Client portal** | A portal for benefits brokers, with a demo coming once my designer toolkit is ready to show it. |
+
+I'm happy to walk through either one in an interview.
+
 ## What I do
 
 - **Product Design:** user research, usability testing, interaction design, prototyping
