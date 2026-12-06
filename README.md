@@ -10,7 +10,7 @@ I've been designing products for almost 8 years, in enterprise SaaS and benefits
 
 | Project | What it shows | See it |
 | --- | --- | --- |
-| **Lantern design system** | One design system with a theme for each of my products. Tokens, accessible React Aria components (WCAG 2.2) and a documented decision log. | [Storybook](https://lanterndesignsystem.netlify.app/) · [Plan and decisions](https://github.com/sharonlafleur1984/lantern-design-system) |
+| **Lantern design system** | One design system with a theme for each of my products. Tokens, accessible React Aria components (WCAG 2.2) and a documented decision log. | [Storybook](https://lanterndesignsystem.netlify.app/) · [Wiki](https://github.com/sharonlafleur1984/lantern-design-system/wiki) |
 | **After Graduation** | A planner that helps high school students map out life after graduation, built with IEP and 504 accommodations in mind. | [Prototype](https://afterhighschool.netlify.app/) · [Repo](https://github.com/sharonlafleur1984/after-graduation) |
 | **How I work** | My process, custom Claude skills and templates for designing and building with AI. | [Repo](https://github.com/sharonlafleur1984/how-i-work) |
 
