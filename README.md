@@ -4,8 +4,8 @@
 
 I've designed enterprise products for 8+ years in SaaS and benefits technology at BambooHR, HealthEquity, and Workfront (now Adobe Workfront). My style generally gravitates toward extreme simplicity, with moments of delight. I design and build using AI agents, functional front-end code, and Figma.
 
-[Lantern in Storybook](https://lanterndesignsystem.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sharonlafleur/) · [sharonlafleur@gmail.com](mailto:sharonlafleur@gmail.com)
-
+  [LinkedIn](https://www.linkedin.com/in/sharonlafleur/) · [sharonlafleur@gmail.com](mailto:sharonlafleur@gmail.com)
+· [Lantern Design System](https://lanterndesignsystem.netlify.app/)
 ## Selected work
 
 | Project | Details | Links |
